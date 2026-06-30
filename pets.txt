@@ -4,3 +4,5 @@ ca
 chim
 bo
 heo
+vit
+ga
